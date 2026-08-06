@@ -8,6 +8,6 @@ class CiFailureTest {
 
     @Test
     void intentionallyFail() {
-        assertThat(1 + 1).isEqualTo(3);
+        assertThat(1 + 1).isEqualTo(2);
     }
 }
