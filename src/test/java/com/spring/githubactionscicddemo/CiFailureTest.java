@@ -10,4 +10,9 @@ class CiFailureTest {
     void intentionallyFail() {
         assertThat(1 + 1).isEqualTo(2);
     }
+
+    @Test
+    void shouldBlockMerge() {
+        assertThat(1 + 1).isEqualTo(3);
+    }
 }
